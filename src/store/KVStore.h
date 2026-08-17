@@ -1,6 +1,7 @@
 #ifndef KVSTORE_H
 #define KVSTORE_H
-#include<iostream>
+
+#include <iostream>
 #include <string>
 #include <unordered_map>
 
@@ -16,6 +17,10 @@ public:
     bool del(const std::string& key);
 
     bool exists(const std::string& key) const;
+
+    long long incr(const std::string& key);
+
+    long long decr(const std::string& key);
 };
 
 #endif
