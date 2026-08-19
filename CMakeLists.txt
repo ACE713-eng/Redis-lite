@@ -8,6 +8,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 # Include directories
 include_directories(
     ${CMAKE_CURRENT_SOURCE_DIR}/src
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/core
     ${CMAKE_CURRENT_SOURCE_DIR}/src/server
     ${CMAKE_CURRENT_SOURCE_DIR}/src/parser
     ${CMAKE_CURRENT_SOURCE_DIR}/src/utils
@@ -19,6 +20,7 @@ set(REDIS_LITE_CORE_SOURCES
     src/utils/Logger.cpp
     src/store/KVStore.cpp
     src/parser/CommandParser.cpp
+    src/core/CommandExecutor.cpp
     src/server/Server.cpp
 )
 
